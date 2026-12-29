@@ -1,1 +1,1 @@
-# rgbt-night-segmentation
+# RGB-Thermal Night Segmentation
